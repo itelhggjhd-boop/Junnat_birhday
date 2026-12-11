@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy 16th Birthday, Jannat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="locked">
+  <!-- Ambient Floating Petals & Golden Particles Canvas -->
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+
+  <!-- 1. OPENING SCREEN -->
+  <section id="opening-screen" class="opening-screen" aria-label="Birthday Surprise Entrance">
+    <div class="opening-glow" aria-hidden="true"></div>
+    <img
+      src="assets/lily-arrangement.png"
+      alt=""
+      class="opening-lily opening-lily-left"
+      aria-hidden="true"
+    />
+    <img
+      src="assets/lily-arrangement.png"
+      alt=""
+      class="opening-lily opening-lily-right"
+      aria-hidden="true"
+    />
+
+    <div class="opening-content">
+      <p class="eyebrow animate-rise" style="--delay: 0.15s">SWEET SIXTEEN &bull; EXCLUSIVE CELEBRATION</p>
+      <h1 class="opening-title animate-rise" style="--delay: 0.35s">
+        A SPECIAL DAY FOR SOMEONE SPECIAL
+      </h1>
+      <div class="gold-divider animate-rise" style="--delay: 0.55s">
+        <span></span><i>&#10022;</i><span></span>
+      </div>
+      <p class="opening-subtitle animate-rise" style="--delay: 0.7s">
+        Someone beautiful is turning 16...
+      </p>
+      <button
+        id="open-surprise-btn"
+        class="btn-luxury animate-rise"
+        style="--delay: 0.9s"
+        type="button"
+      >
+        <span>OPEN YOUR SURPRISE &#10024;</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- FLOATING LUXURY HEADER & MUSIC CONTROLS -->
+  <header id="top-bar" class="top-bar" aria-label="Navigation and Sound Controls">
+    <a href="#hero" class="brand-mark">Jannat &bull; 16</a>
+    <nav class="top-nav" aria-label="Section Navigation">
+      <a href="#gallery">Gallery</a>
+      <a href="#message">Letter</a>
+      <a href="#cake">Cake</a>
+      <a href="#fireworks">Fireworks</a>
+    </nav>
+    <div class="audio-controls" role="group" aria-label="Background Music Controls">
+      <button
+        id="music-toggle-btn"
+        class="audio-btn"
+        type="button"
+        aria-label="Play or pause background music"
+        aria-pressed="false"
+      >
+        <span class="eq-bars" aria-hidden="true">
+          <i></i><i></i><i></i>
+        </span>
+        <span id="music-toggle-label">Play Music</span>
+      </button>
+      <button
+        id="mute-btn"
+        class="audio-icon-btn"
+        type="button"
+        aria-label="Mute or unmute sound"
+        aria-pressed="false"
+        title="Mute / Unmute"
+      >
+        <svg id="icon-sound-on" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M11 5L6 9H2v6h4l5 4V5z"></path>
+          <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+          <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+        </svg>
+        <svg id="icon-sound-off" class="hidden" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M11 5L6 9H2v6h4l5 4V5z"></path>
+          <line x1="23" y1="9" x2="17" y2="15"></line>
+          <line x1="17" y1="9" x2="23" y2="15"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-experience" class="main-experience">
+    <!-- 2. MAIN BIRTHDAY HERO SECTION -->
+    <section id="hero" class="hero-section">
+      <div class="hero-aura" aria-hidden="true"></div>
+      <img
+        src="assets/lily-arrangement.png"
+        alt=""
+        class="section-lily hero-lily-left"
+        aria-hidden="true"
+      />
+      <img
+        src="assets/lily-arrangement.png"
+        alt=""
+        class="section-lily hero-lily-right"
+        aria-hidden="true"
+      />
+
+      <div class="hero-inner reveal">
+        <p class="eyebrow">CHAPTER SIXTEEN</p>
+        <h2 class="hero-kicker">HAPPY 16TH BIRTHDAY</h2>
+        <div class="hero-name-wrap">
+          <span class="hero-name">Jannat</span>
+        </div>
+        <div class="gold-divider">
+          <span></span><i>&#10022;</i><span></span>
+        </div>
+        <p class="hero-tagline">Today is all about you.</p>
+        <a href="#gallery" class="scroll-cue" aria-label="Scroll to gallery">
+          <span>Explore Your Celebration</span>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 5v14M5 12l7 7 7-7"></path>
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- 3. ORIGINAL PHOTO GALLERY -->
+    <section id="gallery" class="gallery-section">
+      <div class="section-header reveal">
+        <p class="eyebrow">PORTRAITS OF GRACE</p>
+        <h2 class="section-title">Cherished Moments</h2>
+        <p class="section-subtitle">Tap any photograph to view it in full radiance.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="photo-card reveal" data-index="0">
+          <button class="photo-frame-btn" type="button" aria-label="Expand first portrait of Jannat">
+            <div class="golden-frame">
+              <div class="frame-inner">
+                <img
+                  src="assets/photo-1.jpg"
+                  alt="Jannat in traditional attire surrounded by floral garlands"
+                  class="gallery-img"
+                  loading="lazy"
+                />
+              </div>
+              <span class="frame-corner tl" aria-hidden="true"></span>
+              <span class="frame-corner tr" aria-hidden="true"></span>
+              <span class="frame-corner bl" aria-hidden="true"></span>
+              <span class="frame-corner br" aria-hidden="true"></span>
+            </div>
+            <figcaption class="photo-caption">
+              <span class="caption-num">01</span>
+              <span class="caption-text">Timeless Grace</span>
+              <span class="caption-hint">Tap to expand</span>
+            </figcaption>
+          </button>
+        </figure>
+
+        <figure class="photo-card reveal" data-index="1">
+          <button class="photo-frame-btn" type="button" aria-label="Expand second portrait of Jannat with birthday balloons">
+            <div class="golden-frame">
+              <div class="frame-inner">
+                <img
+                  src="assets/photo-2.jpg"
+                  alt="Jannat in black embroidered outfit reaching for birthday balloons"
+                  class="gallery-img"
+                  loading="lazy"
+                />
+              </div>
+              <span class="frame-corner tl" aria-hidden="true"></span>
+              <span class="frame-corner tr" aria-hidden="true"></span>
+              <span class="frame-corner bl" aria-hidden="true"></span>
+              <span class="frame-corner br" aria-hidden="true"></span>
+            </div>
+            <figcaption class="photo-caption">
+              <span class="caption-num">02</span>
+              <span class="caption-text">Sixteen &amp; Shining</span>
+              <span class="caption-hint">Tap to expand</span>
+            </figcaption>
+          </button>
+        </figure>
+
+        <figure class="photo-card reveal" data-index="2">
+          <button class="photo-frame-btn" type="button" aria-label="Expand third portrait of Jannat in the garden">
+            <div class="golden-frame">
+              <div class="frame-inner">
+                <img
+                  src="assets/photo-3.jpg"
+                  alt="Jannat in a floral black and pink outfit among green garden leaves"
+                  class="gallery-img"
+                  style="object-position: 70% 62%"
+                  loading="lazy"
+                />
+              </div>
+              <span class="frame-corner tl" aria-hidden="true"></span>
+              <span class="frame-corner tr" aria-hidden="true"></span>
+              <span class="frame-corner bl" aria-hidden="true"></span>
+              <span class="frame-corner br" aria-hidden="true"></span>
+            </div>
+            <figcaption class="photo-caption">
+              <span class="caption-num">03</span>
+              <span class="caption-text">Garden Blush</span>
+              <span class="caption-hint">Tap to expand</span>
+            </figcaption>
+          </button>
+        </figure>
+
+        <figure class="photo-card reveal" data-index="3">
+          <button class="photo-frame-btn" type="button" aria-label="Expand fourth portrait of Jannat on the festive stage">
+            <div class="golden-frame">
+              <div class="frame-inner">
+                <img
+                  src="assets/photo-4.jpg"
+                  alt="Jannat in an embroidered orange outfit on a flower-decorated stage"
+                  class="gallery-img"
+                  style="object-position: center 30%"
+                  loading="lazy"
+                />
+              </div>
+              <span class="frame-corner tl" aria-hidden="true"></span>
+              <span class="frame-corner tr" aria-hidden="true"></span>
+              <span class="frame-corner bl" aria-hidden="true"></span>
+              <span class="frame-corner br" aria-hidden="true"></span>
+            </div>
+            <figcaption class="photo-caption">
+              <span class="caption-num">04</span>
+              <span class="caption-text">Festive Glow</span>
+              <span class="caption-hint">Tap to expand</span>
+            </figcaption>
+          </button>
+        </figure>
+
+        <figure class="photo-card reveal" data-index="4">
+          <button class="photo-frame-btn" type="button" aria-label="Expand fifth portrait of Jannat by the lake">
+            <div class="golden-frame">
+              <div class="frame-inner">
+                <img
+                  src="assets/photo-5.jpg"
+                  alt="Jannat in a plum outfit by the lake with colorful boats"
+                  class="gallery-img"
+                  style="object-position: 56% center"
+                  loading="lazy"
+                />
+              </div>
+              <span class="frame-corner tl" aria-hidden="true"></span>
+              <span class="frame-corner tr" aria-hidden="true"></span>
+              <span class="frame-corner bl" aria-hidden="true"></span>
+              <span class="frame-corner br" aria-hidden="true"></span>
+            </div>
+            <figcaption class="photo-caption">
+              <span class="caption-num">05</span>
+              <span class="caption-text">Lakeside Calm</span>
+              <span class="caption-hint">Tap to expand</span>
+            </figcaption>
+          </button>
+        </figure>
+
+        <figure class="photo-card reveal" data-index="5">
+          <button class="photo-frame-btn" type="button" aria-label="Expand sixth portrait of Jannat in black embroidery">
+            <div class="golden-frame">
+              <div class="frame-inner">
+                <img
+                  src="assets/photo-6.jpg"
+                  alt="Jannat in a black embroidered outfit seated on a marble floor"
+                  class="gallery-img"
+                  style="object-position: center 40%"
+                  loading="lazy"
+                />
+              </div>
+              <span class="frame-corner tl" aria-hidden="true"></span>
+              <span class="frame-corner tr" aria-hidden="true"></span>
+              <span class="frame-corner bl" aria-hidden="true"></span>
+              <span class="frame-corner br" aria-hidden="true"></span>
+            </div>
+            <figcaption class="photo-caption">
+              <span class="caption-num">06</span>
+              <span class="caption-text">Midnight Embroidery</span>
+              <span class="caption-hint">Tap to expand</span>
+            </figcaption>
+          </button>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 4. SPECIAL BIRTHDAY MESSAGE -->
+    <section id="message" class="message-section">
+      <div class="message-shell reveal">
+        <img
+          src="assets/lily-arrangement.png"
+          alt=""
+          class="message-lily message-lily-tl"
+          aria-hidden="true"
+        />
+        <img
+          src="assets/lily-arrangement.png"
+          alt=""
+          class="message-lily message-lily-br"
+          aria-hidden="true"
+        />
+
+        <div class="message-card">
+          <p class="eyebrow">A HEARTFELT NOTE</p>
+          <h2 class="section-title">TO MY BEAUTIFUL SISTER</h2>
+          <div class="gold-divider">
+            <span></span><i>&#10022;</i><span></span>
+          </div>
+          <div class="letter-body">
+            <p>
+              Dearest Jannat,
+            </p>
+            <p>
+              Watching you grow into the kind, luminous, and remarkable young woman you are today
+              has been one of the greatest joys of my life. Turning sixteen is more than just a
+              milestone—it is the beginning of a radiant new chapter filled with dreams waiting for
+              your light.
+            </p>
+            <p>
+              You bring warmth into every room, quiet strength into every challenge, and a kind of
+              genuine beauty that makes everyone around you feel loved. Never lose your gentle
+              heart, your bright laughter, or the confidence to chase everything you deserve.
+            </p>
+            <p class="letter-closing">
+              May this sixteenth year surround you with endless happiness, peace, and memories
+              you will treasure forever. Happy 16th Birthday, Jannat.
+            </p>
+          </div>
+          <p class="letter-signature">With all my love, always</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. INTERACTIVE 3D BIRTHDAY CAKE -->
+    <section id="cake" class="cake-section">
+      <div class="section-header reveal">
+        <p class="eyebrow">SWEET SIXTEEN WISH</p>
+        <h2 class="section-title">Make a Wish, Jannat</h2>
+        <p class="section-subtitle" id="cake-status-text">
+          Tap any candle—or blow them all out together—to unlock your birthday celebration.
+        </p>
+      </div>
+
+      <div class="cake-stage reveal">
+        <canvas id="cake-confetti-canvas" aria-hidden="true"></canvas>
+
+        <div class="cake-3d-wrapper" id="cake-3d-wrapper">
+          <!-- Golden 16 Topper -->
+          <div class="cake-topper" aria-hidden="true">16</div>
+
+          <!-- Upper Tier + 8 Candles -->
+          <div class="cake-tier tier-top">
+            <div class="candles-row candles-top" id="candles-top" role="group" aria-label="Upper tier birthday candles"></div>
+            <div class="tier-gold-rim"></div>
+            <div class="tier-filigree"></div>
+            <div class="tier-pearls"></div>
+          </div>
+
+          <!-- Lower Tier + 8 Candles -->
+          <div class="cake-tier tier-bottom">
+            <div class="candles-row candles-bottom" id="candles-bottom" role="group" aria-label="Lower tier birthday candles"></div>
+            <div class="tier-gold-rim"></div>
+            <div class="tier-filigree"></div>
+            <div class="tier-pearls"></div>
+          </div>
+
+          <!-- Luxury Pedestal Stand -->
+          <div class="cake-stand">
+            <div class="stand-plate"></div>
+            <div class="stand-stem"></div>
+            <div class="stand-base"></div>
+          </div>
+        </div>
+
+        <div class="cake-actions">
+          <button id="blow-candles-btn" class="btn-luxury" type="button">
+            <span>Blow Out the 16 Candles &#10024;</span>
+          </button>
+          <button id="relight-candles-btn" class="btn-ghost hidden" type="button">
+            Relight All 16 Candles
+          </button>
+        </div>
+
+        <div id="wish-banner" class="wish-banner hidden" role="status" aria-live="polite">
+          <p class="wish-title">&#10022; Happy 16th Birthday, Jannat! &#10022;</p>
+          <p class="wish-desc">
+            All 16 candles are blown out. May every wish in your heart bloom into reality this year.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FIREWORKS CELEBRATION -->
+    <section id="fireworks" class="fireworks-section">
+      <canvas id="fireworks-canvas" aria-label="Interactive golden fireworks night sky"></canvas>
+      <div class="fireworks-overlay">
+        <p class="eyebrow">A NIGHT IN GOLD</p>
+        <h2 class="fireworks-title">16 YEARS OF BEAUTY, HAPPINESS &amp; MEMORIES</h2>
+        <p class="fireworks-hint">Tap anywhere in the night sky or press below to launch golden fireworks.</p>
+        <button id="launch-fireworks-btn" class="btn-luxury" type="button">
+          <span>Launch Golden Fireworks &#10024;</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 7. FINAL SURPRISE SECTION -->
+    <section id="finale" class="finale-section">
+      <img
+        src="assets/lily-arrangement.png"
+        alt=""
+        class="section-lily finale-lily-left"
+        aria-hidden="true"
+      />
+      <img
+        src="assets/lily-arrangement.png"
+        alt=""
+        class="section-lily finale-lily-right"
+        aria-hidden="true"
+      />
+
+      <div class="finale-content reveal">
+        <p class="eyebrow">FOREVER SHINING</p>
+        <h2 class="finale-title">ONCE AGAIN, HAPPY 16TH BIRTHDAY!</h2>
+        <p class="finale-name">Jannat</p>
+        <div class="gold-divider">
+          <span></span><i>&#10022;</i><span></span>
+        </div>
+        <p class="finale-note">
+          May your sixteenth year be as unforgettable, radiant, and extraordinary as you are.
+        </p>
+        <div class="finale-actions">
+          <button id="replay-opening-btn" class="btn-luxury" type="button">
+            <span>Replay Opening Surprise &#10024;</span>
+          </button>
+          <a href="#hero" class="btn-ghost">Back to Top</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- LIGHTBOX MODAL FOR ORIGINAL PHOTOGRAPHS -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Expanded Photograph View">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close photo view">&times;</button>
+    <button id="lightbox-prev" class="lightbox-nav prev" type="button" aria-label="Previous photograph">&#10094;</button>
+    <div class="lightbox-stage">
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+    <button id="lightbox-next" class="lightbox-nav next" type="button" aria-label="Next photograph">&#10095;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
